@@ -1,6 +1,3 @@
-print("Hello")
-print("vvce")
-print("done")
-print("devops")
-print("eg")
+
 print("hlo vvce")
+print("devopss")
